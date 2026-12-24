@@ -18,11 +18,12 @@ sebelumnya. Satu panggilan AskUserQuestion maks 4 pertanyaan; pertanyaan terbuka
 4. Kebutuhan non-fungsional: performa, keamanan, kepatuhan/regulasi, aksesibilitas, bahasa.
 
 ## Ronde 3 — Arsitektur & peta folder
-**Aplikasi baru:** jangan tanyakan pertanyaan di bawah sekarang. Arsitektur dan folder dipilih setelah
-wireframe dan system design disetujui (`app-design-flow.md`). Di ronde ini cukup tanyakan:
+**Aplikasi baru:** jangan tanyakan pertanyaan di bawah sekarang. Arsitektur, folder, dan tech stack
+dipilih setelah wireframe dan system design disetujui (`app-design-flow.md`). Di ronde ini cukup tanyakan:
 - Wireframe: sudah punya, mau pilih dari beberapa arah, atau dibuatkan? Ada referensi yang disukai?
 - System design: sudah punya atau dibuatkan?
-- Batasan yang sudah pasti: ukuran tim, tempat menjalankan app, anggaran, bahasa atau framework yang wajib.
+- Batasan yang sudah pasti: ukuran tim, tempat menjalankan app, anggaran, teknologi yang wajib, yang
+  sudah dikuasai tim, dan yang tidak disukai. Kalau user tidak tahu, tidak apa-apa: nanti direkomendasikan.
 
 **Aplikasi yang sudah ada, atau bukan aplikasi:**
 1. Stack yang dipakai (frontend, backend, database, infra). Konfirmasi hasil survei.
@@ -36,8 +37,8 @@ wireframe dan system design disetujui (`app-design-flow.md`). Di ronde ini cukup
 ## Ronde 4 — Proses step-by-step & definisi beres
 1. Tahapan kerja yang diinginkan dari awal sampai selesai (mis. Setup → Core → Backend API →
    Frontend → Integrasi → Testing → Deploy). Sesuaikan dengan project. Untuk aplikasi baru, tahap desain
-   (wireframe, system design, arsitektur) selalu mendahului tahap ngoding, dan rincian tahap ngoding
-   dilengkapi setelah arsitektur dipilih.
+   (wireframe, system design, arsitektur, tech stack) selalu mendahului tahap ngoding, dan rincian tahap ngoding
+   dilengkapi setelah tech stack dipilih.
 2. Untuk **setiap** tahap: seperti apa kondisi "beres"? Minta yang bisa dicek, contoh:
    - "halaman login bisa dibuka di localhost:3000 dan login berhasil dengan akun demo"
    - "`npm test` lulus semua, coverage modul core ≥ 80%"

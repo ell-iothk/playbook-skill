@@ -1,6 +1,6 @@
 ---
 name: playbook
-description: Membuat atau memperbarui playbook.md project lewat wawancara dengan user, lengkap dengan PRD, alur desain untuk aplikasi (wireframe, system design, lalu pilihan arsitektur app), tabel rujukan area (frontend/backend/core/dll.) ke folder & file, proses step-by-step beserta definisi "beres"-nya, dan rules; lalu memasang aturan di CLAUDE.md agar Claude selalu membaca playbook.md sebelum bekerja dan mengecek ulang sebelum menjawab. Gunakan skill ini setiap kali user mengetik /playbook, minta "buat playbook", "setup playbook", "update playbook", "wawancarai saya soal project", "bikin PRD + aturan kerja project", atau ingin Claude punya panduan/rujukan tetap untuk project — walaupun kata "playbook" tidak disebut tapi maksudnya membuat pegangan kerja project.
+description: Membuat atau memperbarui playbook.md project lewat wawancara dengan user, lengkap dengan PRD, alur desain untuk aplikasi (wireframe, system design, pilihan arsitektur app, lalu rekomendasi tech stack), tabel rujukan area (frontend/backend/core/dll.) ke folder & file, proses step-by-step beserta definisi "beres"-nya, dan rules; lalu memasang aturan di CLAUDE.md agar Claude selalu membaca playbook.md sebelum bekerja dan mengecek ulang sebelum menjawab. Gunakan skill ini setiap kali user mengetik /playbook, minta "buat playbook", "setup playbook", "update playbook", "wawancarai saya soal project", "bikin PRD + aturan kerja project", atau ingin Claude punya panduan/rujukan tetap untuk project — walaupun kata "playbook" tidak disebut tapi maksudnya membuat pegangan kerja project.
 ---
 
 # Playbook
@@ -21,14 +21,14 @@ memenuhi kriteria. Playbook membuat semua itu eksplisit dan bisa dicek ulang.
 | `playbook.md` (root project) | Peta project: rujukan dokumen, tabel routing area → folder/file, proses step-by-step + definisi beres, rules, perintah, checklist sebelum menjawab |
 | `docs/PRD.md` (atau lokasi PRD yang sudah ada) | Product Requirements Document. **Wajib ada.** |
 | `docs/wireframes/` atau link Figma | Khusus aplikasi: wireframe yang disetujui |
-| `docs/system-design.md` | Khusus aplikasi: rancangan sistem dan keputusan arsitektur app |
+| `docs/system-design.md` | Khusus aplikasi: rancangan sistem, keputusan arsitektur app, dan tech stack |
 | `CLAUDE.md` (root project) | Blok aturan di antara penanda `<!-- playbook:start -->` dan `<!-- playbook:end -->` yang mewajibkan membaca playbook dulu & cek ulang sebelum menjawab |
 
 Template ada di `references/`:
 - `references/interview-guide.md`: daftar pertanyaan wawancara per ronde
 - `references/playbook-template.md`: struktur wajib playbook.md
 - `references/prd-template.md`: struktur wajib PRD
-- `references/app-design-flow.md`: khusus aplikasi, tahap wireframe, system design, dan pilihan arsitektur
+- `references/app-design-flow.md`: khusus aplikasi, tahap wireframe, system design, arsitektur, dan tech stack
 - `references/claude-md-block.md`: blok yang dipasang ke CLAUDE.md
 
 ## Alur kerja
@@ -44,10 +44,10 @@ Template ada di `references/`:
   skrip sekali pakai). Kalau tidak jelas, tanyakan. Untuk aplikasi, baca `references/app-design-flow.md`
   dan ikuti urutannya:
 
-  **Goals → PRD → Wireframe → System design → Arsitektur app → Playbook final → Ngoding**
+  **Goals → PRD → Wireframe → System design → Arsitektur app → Tech stack → Playbook final → Ngoding**
 
-  Arsitektur sengaja dipilih belakangan, karena baru masuk akal setelah kebutuhan, layar, dan alur
-  datanya jelas. Bukan aplikasi → lewati tahap 5 di bawah.
+  Arsitektur dan tech stack sengaja dipilih belakangan, karena baru masuk akal setelah kebutuhan,
+  layar, dan alur datanya jelas. Bukan aplikasi → lewati tahap 5 di bawah.
 - Kalau playbook sudah ada dan tahap desainnya belum selesai, lanjutkan dari tahap pertama yang belum
   beres di playbook §5, jangan mulai dari awal.
 
@@ -79,18 +79,20 @@ dikarang.
 
 Untuk aplikasi, minta persetujuan PRD sebelum lanjut.
 
-### 5. Khusus aplikasi: wireframe, system design, arsitektur
+### 5. Khusus aplikasi: wireframe, system design, arsitektur, tech stack
 Ikuti `references/app-design-flow.md`. Ringkasnya:
 1. **Tulis `playbook.md` awal dulu** (langkah 6 dan 7) dengan tahap desain di §5. Bagian yang bergantung
-   pada arsitektur diisi `TBD — menunggu arsitektur`. Tahap desain bisa makan beberapa sesi, dan playbook
+   pada arsitektur atau stack diisi `TBD — menunggu arsitektur` atau `TBD — menunggu tech stack`. Tahap desain bisa makan beberapa sesi, dan playbook
    awal ini yang membuat sesi berikutnya tahu harus lanjut dari mana.
 2. **Wireframe**: pakai yang sudah ada, pilih dari 2–3 arah, atau buatkan. Tunggu persetujuan.
 3. **System design**: pakai yang sudah ada atau buatkan `docs/system-design.md`. Tunggu persetujuan.
 4. **Arsitektur app**: bandingkan 2–3 pilihan yang cocok (mis. UI, backend, dan core dalam 3 folder atau
    3 repo, monolith, microservices), beri satu rekomendasi, lalu user memilih.
-5. **Lengkapi playbook** dengan hasilnya: stack, Routing, peta folder, tahap ngoding, rules per area.
+5. **Tech stack**: riset lewat subagent (atau sendiri untuk project kecil), rekomendasikan satu paket utuh
+   beserta alasan dan versinya, lalu user menyetujui atau mengganti bagian tertentu.
+6. **Lengkapi playbook** dengan hasilnya: stack, Routing, peta folder, tahap ngoding, rules per area.
 
-Jangan menulis kode aplikasi sebelum arsitektur disetujui. App yang sudah jalan cukup dicatat keadaannya
+Jangan menulis kode aplikasi sebelum arsitektur dan tech stack disetujui. App yang sudah jalan cukup dicatat keadaannya
 dan dilengkapi yang kurang, tidak diulang dari awal.
 
 ### 6. Tulis playbook.md

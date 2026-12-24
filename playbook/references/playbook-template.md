@@ -29,7 +29,7 @@ bagian; kalau belum ada isinya tulis `TBD — <apa yang perlu diputuskan>`.
 - **Tujuan saat ini:** <bangun dari nol / lanjut / perbaiki / refactor>
 - **Ukuran berhasil:** <metrik/kriteria>
 - **Tenggat/milestone:** <tanggal atau TBD>
-- **Stack:** <frontend / backend / DB / infra>
+- **Stack:** <frontend / backend / DB / infra beserta versinya; atau `TBD — menunggu tech stack`>
 - **Arsitektur app:** <mis. UI, backend, core dalam satu repo 3 folder; atau `TBD — menunggu arsitektur`>
 
 ## 2. Dokumen Rujukan
@@ -72,7 +72,7 @@ Kalau permintaan tidak cocok dengan baris mana pun → tanya user, lalu usulkan 
 ## 5. Proses Step-by-Step
 Status: `[ ]` belum · `[~]` sedang dikerjakan · `[x]` beres (sudah memenuhi Definisi Beres)
 
-<Khusus aplikasi baru: pakai tahap desain D1–D4 ini sebelum Tahap 1. Bukan aplikasi: hapus.>
+<Khusus aplikasi baru: pakai tahap desain D1–D5 ini sebelum Tahap 1. Bukan aplikasi: hapus.>
 
 | Tahap desain | Output | Definisi Beres | Status | Disetujui |
 |--------------|--------|----------------|--------|-----------|
@@ -80,6 +80,7 @@ Status: `[ ]` belum · `[~]` sedang dikerjakan · `[x]` beres (sudah memenuhi De
 | D2 Wireframe | `docs/wireframes/` atau link | Setiap fitur Must yang punya tampilan ada layarnya, alur utama bisa diikuti | `[ ]` | <tanggal> |
 | D3 System design | `docs/system-design.md` | Setiap alur wireframe punya jalur data, setiap data punya pemilik | `[ ]` | <tanggal> |
 | D4 Arsitektur app | `docs/system-design.md` §9 | Setiap komponen punya folder, repo, atau service; Routing §3 dan peta folder §4 sudah diisi | `[ ]` | <tanggal> |
+| D5 Tech stack | `docs/system-design.md` §10 | Setiap bagian punya teknologi dan versi; stack §1 dan perintah §7 sudah diisi | `[ ]` | <tanggal> |
 
 ### Tahap 1 — <Nama tahap> `[ ]`
 - **Tujuan:** <...>
@@ -101,7 +102,7 @@ Status: `[ ]` belum · `[~]` sedang dikerjakan · `[x]` beres (sudah memenuhi De
 ### 6.1 Global
 - <bahasa jawaban, gaya laporan>
 - <konvensi kode umum>
-- Khusus aplikasi: kode aplikasi baru ditulis setelah tahap desain D1–D4 disetujui, berurutan.
+- Khusus aplikasi: kode aplikasi baru ditulis setelah tahap desain D1–D5 disetujui, berurutan.
 - Jangan menyatakan sebuah tahap selesai sebelum semua poin Definisi Beres-nya terpenuhi dan terverifikasi.
 
 ### 6.2 Per Area
