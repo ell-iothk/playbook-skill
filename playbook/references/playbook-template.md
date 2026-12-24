@@ -30,12 +30,15 @@ bagian; kalau belum ada isinya tulis `TBD — <apa yang perlu diputuskan>`.
 - **Ukuran berhasil:** <metrik/kriteria>
 - **Tenggat/milestone:** <tanggal atau TBD>
 - **Stack:** <frontend / backend / DB / infra>
+- **Arsitektur app:** <mis. UI, backend, core dalam satu repo 3 folder; atau `TBD — menunggu arsitektur`>
 
 ## 2. Dokumen Rujukan
 | Dokumen | Path | Kapan dibaca |
 |---------|------|--------------|
 | PRD | [`docs/PRD.md`](docs/PRD.md) | Setiap menambah/mengubah fitur atau ragu soal lingkup |
-| <API spec / ERD / desain> | `<path atau URL>` | <kapan> |
+| Wireframe (khusus aplikasi) | `docs/wireframes/` atau link Figma | Setiap pekerjaan tampilan |
+| System design (khusus aplikasi) | [`docs/system-design.md`](docs/system-design.md) | Setiap mengubah alur data, API, atau struktur app |
+| <API spec / ERD / lainnya> | `<path atau URL>` | <kapan> |
 
 ## 3. Routing: Permintaan → Area → Folder/File
 Cara pakai: cocokkan permintaan user dengan kolom "Kata kunci / jenis permintaan", lalu baca
@@ -69,6 +72,15 @@ Kalau permintaan tidak cocok dengan baris mana pun → tanya user, lalu usulkan 
 ## 5. Proses Step-by-Step
 Status: `[ ]` belum · `[~]` sedang dikerjakan · `[x]` beres (sudah memenuhi Definisi Beres)
 
+<Khusus aplikasi baru: pakai tahap desain D1–D4 ini sebelum Tahap 1. Bukan aplikasi: hapus.>
+
+| Tahap desain | Output | Definisi Beres | Status | Disetujui |
+|--------------|--------|----------------|--------|-----------|
+| D1 Goals dan PRD | `docs/PRD.md` | Setiap fitur Must punya kriteria penerimaan yang bisa dicek | `[ ]` | <tanggal> |
+| D2 Wireframe | `docs/wireframes/` atau link | Setiap fitur Must yang punya tampilan ada layarnya, alur utama bisa diikuti | `[ ]` | <tanggal> |
+| D3 System design | `docs/system-design.md` | Setiap alur wireframe punya jalur data, setiap data punya pemilik | `[ ]` | <tanggal> |
+| D4 Arsitektur app | `docs/system-design.md` §9 | Setiap komponen punya folder, repo, atau service; Routing §3 dan peta folder §4 sudah diisi | `[ ]` | <tanggal> |
+
 ### Tahap 1 — <Nama tahap> `[ ]`
 - **Tujuan:** <...>
 - **Area/folder:** <link ke baris routing>
@@ -89,6 +101,7 @@ Status: `[ ]` belum · `[~]` sedang dikerjakan · `[x]` beres (sudah memenuhi De
 ### 6.1 Global
 - <bahasa jawaban, gaya laporan>
 - <konvensi kode umum>
+- Khusus aplikasi: kode aplikasi baru ditulis setelah tahap desain D1–D4 disetujui, berurutan.
 - Jangan menyatakan sebuah tahap selesai sebelum semua poin Definisi Beres-nya terpenuhi dan terverifikasi.
 
 ### 6.2 Per Area
@@ -118,6 +131,7 @@ Sebelum memberi jawaban akhir ke user, cek ulang:
 - [ ] Area yang saya sentuh sesuai baris Routing (§3); tidak ada folder lain yang ikut terubah tanpa alasan.
 - [ ] File kunci area tersebut sudah dibaca.
 - [ ] Perubahan sesuai lingkup PRD; kalau di luar lingkup, sudah ditanyakan.
+- [ ] Khusus aplikasi: sesuai wireframe dan system design yang disetujui; tahap desain tidak dilompati.
 - [ ] Tidak melanggar §6.3 Dilarang; hal di §6.4 sudah ditanyakan dulu.
 - [ ] Kalau mengklaim sebuah tahap/fitur beres: semua poin Definisi Beres (§5) terpenuhi dan sudah diverifikasi dengan cara verifikasinya.
 - [ ] Status tahap di §5 dan Changelog (§9) sudah diperbarui bila ada progres.

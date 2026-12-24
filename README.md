@@ -4,7 +4,11 @@ Skill untuk Claude yang mewawancarai kamu soal project, lalu menulis pegangan ke
 
 - `playbook.md`: area kerja dan foldernya, langkah kerja beserta definisi beres, rules, dan checklist
 - `docs/PRD.md`: kebutuhan produk
+- khusus aplikasi: wireframe, `docs/system-design.md`, dan pilihan arsitektur app
 - blok aturan di `CLAUDE.md`, supaya playbook selalu dibaca sebelum bekerja
+
+Untuk project aplikasi, urutannya: Goals → PRD → Wireframe → System design → Arsitektur app → Playbook
+final → baru ngoding. Setiap tahap menunggu persetujuan kamu.
 
 ## Pasang di Claude Code
 
@@ -34,4 +38,5 @@ cp -r playbook ~/.claude/skills/
 | `playbook/references/interview-guide.md` | Pertanyaan wawancara |
 | `playbook/references/playbook-template.md` | Template playbook |
 | `playbook/references/prd-template.md` | Template PRD |
+| `playbook/references/app-design-flow.md` | Alur desain khusus aplikasi |
 | `playbook/references/claude-md-block.md` | Blok aturan untuk `CLAUDE.md` |

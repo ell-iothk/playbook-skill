@@ -18,6 +18,13 @@ sebelumnya. Satu panggilan AskUserQuestion maks 4 pertanyaan; pertanyaan terbuka
 4. Kebutuhan non-fungsional: performa, keamanan, kepatuhan/regulasi, aksesibilitas, bahasa.
 
 ## Ronde 3 — Arsitektur & peta folder
+**Aplikasi baru:** jangan tanyakan pertanyaan di bawah sekarang. Arsitektur dan folder dipilih setelah
+wireframe dan system design disetujui (`app-design-flow.md`). Di ronde ini cukup tanyakan:
+- Wireframe: sudah punya, mau pilih dari beberapa arah, atau dibuatkan? Ada referensi yang disukai?
+- System design: sudah punya atau dibuatkan?
+- Batasan yang sudah pasti: ukuran tim, tempat menjalankan app, anggaran, bahasa atau framework yang wajib.
+
+**Aplikasi yang sudah ada, atau bukan aplikasi:**
 1. Stack yang dipakai (frontend, backend, database, infra). Konfirmasi hasil survei.
 2. Konfirmasi pemetaan area → folder. Contoh: "frontend = `web/`, backend = `api/`, core = `packages/core/`?"
 3. Ada area lain? (shared/lib, infra/devops, scripts, migrasi DB, tes, dokumentasi)
@@ -28,7 +35,9 @@ sebelumnya. Satu panggilan AskUserQuestion maks 4 pertanyaan; pertanyaan terbuka
 
 ## Ronde 4 — Proses step-by-step & definisi beres
 1. Tahapan kerja yang diinginkan dari awal sampai selesai (mis. Setup → Core → Backend API →
-   Frontend → Integrasi → Testing → Deploy). Sesuaikan dengan project.
+   Frontend → Integrasi → Testing → Deploy). Sesuaikan dengan project. Untuk aplikasi baru, tahap desain
+   (wireframe, system design, arsitektur) selalu mendahului tahap ngoding, dan rincian tahap ngoding
+   dilengkapi setelah arsitektur dipilih.
 2. Untuk **setiap** tahap: seperti apa kondisi "beres"? Minta yang bisa dicek, contoh:
    - "halaman login bisa dibuka di localhost:3000 dan login berhasil dengan akun demo"
    - "`npm test` lulus semua, coverage modul core ≥ 80%"
